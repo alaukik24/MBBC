@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>संपर्क करें | पोर्टफ़ोलियो</title>
+<meta name="description" content="अपने सवाल या ज़रूरत के बारे में हमें बताएँ — हम जल्द ही आपसे संपर्क करेंगे।" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">अ</span>
+      मेरा नाम
+    </a>
+    <button class="nav-toggle" aria-label="मेनू खोलें" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">मेरे बारे में</a></li>
+      <li><a href="services.html">हमारी सेवाएँ</a></li>
+      <li><a href="contact.html" class="active">संपर्क करें</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom: 40px;">
+    <div class="hero-devanagari" aria-hidden="true" style="right:-50px; top:-50px;">सं</div>
+    <div class="hero-blob" style="top:-100px; left:-120px;" aria-hidden="true"></div>
+    <div class="container" style="position:relative; z-index:1; text-align:center;">
+      <div class="reveal" style="max-width:640px; margin:0 auto;">
+        <span class="hero-eyebrow">बात करते हैं</span>
+        <h1 style="font-size:clamp(1.9rem, 4vw, 2.7rem);">संपर्क करें</h1>
+        <p style="margin-left:auto; margin-right:auto;">
+          नीचे दिया गया फ़ॉर्म भरें और अपनी ज़रूरत बताएँ — हम जल्द ही आपसे संपर्क करेंगे।
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 20px;">
+    <div class="container contact-layout">
+
+      <div class="info-card reveal">
+        <h3>संपर्क जानकारी</h3>
+        <p>किसी भी सवाल के लिए बेझिझक हमसे जुड़ें — हम आपकी सहायता के लिए हमेशा तैयार हैं।</p>
+
+        <div class="info-row">
+          <span class="icon-dot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+          </span>
+          <div>
+            <strong>फ़ोन</strong>
+            +91 98765 43210
+          </div>
+        </div>
+
+        <div class="info-row">
+          <span class="icon-dot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m2 7 10 6 10-6"/></svg>
+          </span>
+          <div>
+            <strong>ईमेल</strong>
+            info@example.com
+          </div>
+        </div>
+
+        <div class="info-row">
+          <span class="icon-dot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </span>
+          <div>
+            <strong>पता</strong>
+            आपका शहर, राज्य, भारत
+          </div>
+        </div>
+
+        <div class="info-row">
+          <span class="icon-dot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </span>
+          <div>
+            <strong>समय</strong>
+            सोम–शनि, सुबह 10 – शाम 6 बजे
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card reveal">
+        <div class="success-box" id="success-box" role="status" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+          <span>धन्यवाद! आपका संदेश सफलतापूर्वक भेज दिया गया है। हम जल्द ही आपसे संपर्क करेंगे।</span>
+        </div>
+
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">नाम <span class="req">*</span></label>
+              <input type="text" id="name" name="name" placeholder="अपना पूरा नाम लिखें" required />
+              <span class="error-msg" data-error-for="name"></span>
+            </div>
+
+            <div class="field">
+              <label for="place">स्थान <span class="req">*</span></label>
+              <input type="text" id="place" name="place" placeholder="शहर / गाँव का नाम" required />
+              <span class="error-msg" data-error-for="place"></span>
+            </div>
+
+            <div class="field">
+              <label for="age">आयु <span class="req">*</span></label>
+              <input type="number" id="age" name="age" placeholder="जैसे: 28" min="1" max="119" required />
+              <span class="error-msg" data-error-for="age"></span>
+            </div>
+
+            <div class="field">
+              <label for="mobile">मोबाइल नंबर (Mobile Number) <span class="req">*</span></label>
+              <input type="tel" id="mobile" name="mobile" placeholder="10 अंकों का नंबर" maxlength="10" required />
+              <span class="error-msg" data-error-for="mobile"></span>
+            </div>
+
+            <div class="field full">
+              <label for="message">अपना संदेश <span class="req">*</span></label>
+              <textarea id="message" name="message" placeholder="अपनी बात या सवाल यहाँ लिखें..." required></textarea>
+              <span class="error-msg" data-error-for="message"></span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">संदेश भेजें</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-col">
+        <div class="footer-brand"><span class="brand-mark">अ</span> मेरा नाम</div>
+        <p>सरल, भरोसेमंद और पेशेवर सेवाएँ — आपकी ज़रूरतों के अनुसार, हर बार।</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">क्विक लिंक</p>
+        <ul class="footer-links">
+          <li><a href="index.html">मेरे बारे में</a></li>
+          <li><a href="services.html">हमारी सेवाएँ</a></li>
+          <li><a href="contact.html">संपर्क करें</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">हमसे जुड़ें</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.6V4.2C16.5 4.1 15.4 4 14.2 4c-2.6 0-4.4 1.6-4.4 4.5v2.3H7.1v3.2h2.7v8h3.7Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="1"></circle></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.5-1.3.1-.1 0-.3 0-.4L9.2 8.5c-.2-.5-.4-.4-.5-.4h-.4a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.7 4.7 0 0 0 1 2.5 10.7 10.7 0 0 0 4.5 4c1.6.6 2.1.5 2.5.5a2.1 2.1 0 0 0 1.4-1c.2-.3.2-.6.1-.7Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 मेरा नाम. सर्वाधिकार सुरक्षित।
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
